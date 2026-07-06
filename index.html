@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parquímetro</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Parquímetro</h1>
+    
+    <p>Bem-vindo ao Parquímetro!</p>
+    <div id="valoresTempo">
+        <div>
+            <h2>Valores</h2> 
+            <h2>Tempo</h2>
+        </div>
+        <div>
+            <span>R$ 1,00</span>
+            <span>30 minutos</span>
+        </div>
+        <div>
+            <span>R$ 1,75</span>
+            <span>60 minutos</span>
+        </div>
+        <div>
+            <span>R$ 3,00</span>
+            <span>120 minutos</span>
+        </div>
+    </div>
+
+    <div id="pagamento">
+        <h2>Pagamento</h2>
+        <label for="valor">Selecione o valor:</label>
+        <input type="number" id="valor" name="valor" step="0.01" min="0" />
+        <button id="pagar" onclick="paqui.pagar()">Pagar</button>
+        <p id = "tempoPaquimetro"></p>
+        <p id = "troco"></p>
+        
+    </div>
+  </body>
+</html>
